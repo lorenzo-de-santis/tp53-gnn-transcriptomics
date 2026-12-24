@@ -1,0 +1,50 @@
+{
+  "args": {
+    "batch_size": 1024,
+    "corr_threshold": 0.15,
+    "data": "data/processed/real_multidataset_target.tsv.gz",
+    "device": "auto",
+    "epochs": 100,
+    "fast_loader": true,
+    "filter_col": null,
+    "filter_value": null,
+    "folds": 5,
+    "graph_max_cells": 40000,
+    "graph_mode": "spearman_signed",
+    "group_col": "canonical_cell_line",
+    "hidden": 128,
+    "lr": 0.001,
+    "max_cells_per_line": 200,
+    "min_lines_per_class": 3,
+    "models": "gcn_meanpool,signed_sheaf,hypergraph_sheafpool,identity_gnn",
+    "outdir": "results/lodo",
+    "patience": 20,
+    "permute_null": false,
+    "seeds": [
+      42,
+      123
+    ],
+    "smoke": false,
+    "split_mode": "lodo",
+    "task": "binary",
+    "xgboost": true
+  },
+  "batch_size": 1024,
+  "data_file": "data/processed/real_multidataset_target.tsv.gz",
+  "data_sha256": "ce162ea9e2e86ac31d126fe39a82543a927e6ec54cb8dafcd5aa0dce787c0de9",
+  "device": "cuda",
+  "epochs": 100,
+  "fast_loader": true,
+  "folds": 5,
+  "gene_list_sha256": "ed345e6f96a02406",
+  "gpu_name": "NVIDIA A100 80GB PCIe MIG 4g.40gb",
+  "graph_mode": "spearman_signed",
+  "n_genes": 324,
+  "patience": 20,
+  "seeds": [
+    42,
+    123
+  ],
+  "timestamp": "2026-06-20T11:16:47",
+  "torch_version": "2.11.0+cu130"
+}

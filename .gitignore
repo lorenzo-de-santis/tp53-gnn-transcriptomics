@@ -1,0 +1,61 @@
+# Data and derived matrices
+data/*
+!data/README.md
+!data/.gitkeep
+*.h5
+*.h5ad
+*.loom
+*.rds
+*.tsv.gz
+*.csv.gz
+*.parquet
+
+# Model and study artifacts
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.db
+*.sqlite
+checkpoints/
+wandb/
+mlruns/
+
+# Generated outputs (curated result summaries are already tracked)
+results/demo_smoke/
+results/binary_multidataset/
+results/hpo_binary/
+results/explain_binary/
+logs/
+slurm-*.out
+*.log
+*.tgz
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Notebooks and editors
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS and credentials
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+*.pem
+*.key

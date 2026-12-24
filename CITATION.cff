@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite the repository."
+title: "Leakage-Controlled TP53 Classification from Single-Cell Transcriptomics"
+type: software
+authors:
+  - family-names: "De Santis"
+    given-names: "Lorenzo"
+repository-code: "https://github.com/lorenzo-de-santis/tp53-gnn-transcriptomics"
+url: "https://github.com/lorenzo-de-santis/tp53-gnn-transcriptomics"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-24"
+keywords:
+  - graph neural networks
+  - single-cell RNA sequencing
+  - TP53
+  - transcriptomics
+  - data leakage
+  - computational biology

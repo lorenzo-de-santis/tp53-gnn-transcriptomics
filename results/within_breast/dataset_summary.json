@@ -1,0 +1,65 @@
+{
+  "cells": 6501,
+  "classes": [
+    "Mutant",
+    "WT"
+  ],
+  "dataset_sources": [
+    "Gambardella_2022",
+    "SCP542_CCLE"
+  ],
+  "genes": 324,
+  "group_col": "canonical_cell_line",
+  "labels": {
+    "Mutant": {
+      "dataset_sources": [
+        "Gambardella_2022",
+        "SCP542_CCLE"
+      ],
+      "n_cell_lines": 25,
+      "n_cells": 4974,
+      "n_dataset_sources": 2
+    },
+    "WT": {
+      "dataset_sources": [
+        "Gambardella_2022",
+        "SCP542_CCLE"
+      ],
+      "n_cell_lines": 8,
+      "n_cells": 1527,
+      "n_dataset_sources": 2
+    }
+  },
+  "n_groups": 33,
+  "task_audit": {
+    "class_summary": {
+      "Mutant": {
+        "dataset_sources": [
+          "Gambardella_2022",
+          "SCP542_CCLE"
+        ],
+        "n_cell_lines": 150,
+        "n_cells": 61818,
+        "n_dataset_sources": 2
+      },
+      "WT": {
+        "dataset_sources": [
+          "Gambardella_2022",
+          "SCP542_CCLE"
+        ],
+        "n_cell_lines": 56,
+        "n_cells": 20306,
+        "n_dataset_sources": 2
+      }
+    },
+    "classes": [
+      "Mutant",
+      "WT"
+    ],
+    "drop_reason": "not WT or a usable TP53 mutation class",
+    "dropped_cells": 6665,
+    "initial_cells": 88789,
+    "task": "binary",
+    "usable_cells": 82124
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "n_lines": 206,
+  "base_models": [
+    "gat_meanpool",
+    "gatv2_meanpool",
+    "gcn_meanpool",
+    "gcn_weighted_meanpool",
+    "gin_meanpool",
+    "hyper_meanpool",
+    "hypergraph_identity",
+    "hypergraph_sheafpool",
+    "identity_gnn",
+    "sage_meanpool",
+    "sheafpool_net",
+    "signed_sheaf",
+    "transformer_meanpool"
+  ],
+  "base_line_auroc": {
+    "identity_gnn": 0.8337,
+    "hypergraph_identity": 0.8323,
+    "signed_sheaf": 0.8279,
+    "transformer_meanpool": 0.7477,
+    "gatv2_meanpool": 0.673,
+    "sage_meanpool": 0.6338,
+    "sheafpool_net": 0.6245,
+    "gcn_weighted_meanpool": 0.6232,
+    "gat_meanpool": 0.616,
+    "gcn_meanpool": 0.6157,
+    "hyper_meanpool": 0.5948,
+    "gin_meanpool": 0.5829,
+    "hypergraph_sheafpool": 0.5787
+  },
+  "best_single_model": "identity_gnn",
+  "best_single_auroc": 0.8337,
+  "best_single_ci": [
+    0.7644,
+    0.8977
+  ],
+  "stacked_auroc": 0.8383,
+  "stacked_ci": [
+    0.7726,
+    0.9008
+  ],
+  "delta_vs_best_single": 0.0046,
+  "meta_learner_weights": {
+    "identity_gnn": 2.08,
+    "signed_sheaf": 2.079,
+    "hypergraph_identity": 1.747,
+    "transformer_meanpool": 0.401,
+    "gatv2_meanpool": -0.33,
+    "gcn_meanpool": 0.244,
+    "gcn_weighted_meanpool": 0.242,
+    "sage_meanpool": -0.224,
+    "sheafpool_net": 0.22,
+    "hyper_meanpool": 0.165,
+    "hypergraph_sheafpool": 0.147,
+    "gin_meanpool": -0.143,
+    "gat_meanpool": -0.085
+  },
+  "note": "Stacked = CV logistic meta-learner over cell lines on base OOF P(Mutant). Overlapping CIs mean the stack is NOT significantly better than the best single model."
+}

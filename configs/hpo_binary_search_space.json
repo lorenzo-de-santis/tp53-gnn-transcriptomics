@@ -1,0 +1,9 @@
+{
+  "_comment": "Honest HPO search space for the binary multi-dataset TP53 task (scripts/run_hpo_binary.py). Optimizes validation line-level AUROC under a grouped (leave-cell-lines-out) protocol; the held-out test lines are NEVER seen by the objective.",
+  "model": {"type": "categorical", "choices": ["signed_sheaf", "hypergraph_identity", "gcn_meanpool", "gat_meanpool", "hypergraph_sheafpool", "identity_gnn"]},
+  "graph_mode": {"type": "categorical", "choices": ["spearman_signed", "spearman_abs", "pearson_signed", "cosine_knn"]},
+  "hidden": {"type": "categorical", "choices": [64, 96, 128, 192]},
+  "lr": {"type": "float", "low": 3e-4, "high": 5e-3, "log": true},
+  "corr_threshold": {"type": "float", "low": 0.05, "high": 0.3, "log": false},
+  "batch_size": {"type": "categorical", "choices": [64, 128, 256]}
+}

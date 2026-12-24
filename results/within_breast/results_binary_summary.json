@@ -1,0 +1,289 @@
+{
+  "dataset": {
+    "cells": 6501,
+    "classes": [
+      "Mutant",
+      "WT"
+    ],
+    "dataset_sources": [
+      "Gambardella_2022",
+      "SCP542_CCLE"
+    ],
+    "genes": 324,
+    "group_col": "canonical_cell_line",
+    "labels": {
+      "Mutant": {
+        "dataset_sources": [
+          "Gambardella_2022",
+          "SCP542_CCLE"
+        ],
+        "n_cell_lines": 25,
+        "n_cells": 4974,
+        "n_dataset_sources": 2
+      },
+      "WT": {
+        "dataset_sources": [
+          "Gambardella_2022",
+          "SCP542_CCLE"
+        ],
+        "n_cell_lines": 8,
+        "n_cells": 1527,
+        "n_dataset_sources": 2
+      }
+    },
+    "n_groups": 33,
+    "task_audit": {
+      "class_summary": {
+        "Mutant": {
+          "dataset_sources": [
+            "Gambardella_2022",
+            "SCP542_CCLE"
+          ],
+          "n_cell_lines": 150,
+          "n_cells": 61818,
+          "n_dataset_sources": 2
+        },
+        "WT": {
+          "dataset_sources": [
+            "Gambardella_2022",
+            "SCP542_CCLE"
+          ],
+          "n_cell_lines": 56,
+          "n_cells": 20306,
+          "n_dataset_sources": 2
+        }
+      },
+      "classes": [
+        "Mutant",
+        "WT"
+      ],
+      "drop_reason": "not WT or a usable TP53 mutation class",
+      "dropped_cells": 6665,
+      "initial_cells": 88789,
+      "task": "binary",
+      "usable_cells": 82124
+    }
+  },
+  "rows": [
+    {
+      "name": "identity_gnn",
+      "kind": "GNN",
+      "ci_method": "lines",
+      "n_lines": 33,
+      "line_auroc": [
+        0.8066666666666666,
+        0.17307673314329558
+      ],
+      "line_auroc_ci": [
+        0.5879120879120879,
+        0.9753086419753085
+      ],
+      "line_ap": [
+        0.943079365079365,
+        0.05472445003925361
+      ],
+      "line_bacc": [
+        0.6733333333333333,
+        0.1939644870130154
+      ],
+      "line_f1": [
+        0.6480880230880232,
+        0.21252167071035633
+      ]
+    },
+    {
+      "name": "xgboost",
+      "kind": "baseline (XGB)",
+      "ci_method": "folds",
+      "n_lines": null,
+      "line_auroc": [
+        0.8000000000000002,
+        0.17888543819998318
+      ],
+      "line_auroc_ci": [
+        0.7066666666666668,
+        0.8866666666666668
+      ],
+      "line_ap": [
+        0.9373015873015872,
+        0.06921581411904548
+      ],
+      "line_bacc": [
+        0.5833333333333334,
+        0.14907119849998596
+      ],
+      "line_f1": [
+        0.5424242424242425,
+        0.1868372891995743
+      ]
+    },
+    {
+      "name": "gcn_meanpool",
+      "kind": "GNN",
+      "ci_method": "lines",
+      "n_lines": 33,
+      "line_auroc": [
+        0.7599999999999999,
+        0.20264912204760888
+      ],
+      "line_auroc_ci": [
+        0.5303970535393461,
+        0.8869565217391304
+      ],
+      "line_ap": [
+        0.9244761904761902,
+        0.07692125726087753
+      ],
+      "line_bacc": [
+        0.6533333333333334,
+        0.20368821489936254
+      ],
+      "line_f1": [
+        0.5795430495430495,
+        0.17995955601120925
+      ]
+    },
+    {
+      "name": "hypergraph_sheafpool",
+      "kind": "GNN",
+      "ci_method": "lines",
+      "n_lines": 33,
+      "line_auroc": [
+        0.7133333333333334,
+        0.28487814158961994
+      ],
+      "line_auroc_ci": [
+        0.5412892561983471,
+        0.9608695652173913
+      ],
+      "line_ap": [
+        0.9035873015873015,
+        0.1192162445959467
+      ],
+      "line_bacc": [
+        0.6266666666666667,
+        0.18873850222522753
+      ],
+      "line_f1": [
+        0.562866762866763,
+        0.19387823866198667
+      ]
+    },
+    {
+      "name": "signed_sheaf",
+      "kind": "GNN",
+      "ci_method": "lines",
+      "n_lines": 33,
+      "line_auroc": [
+        0.6,
+        0.25560386016907755
+      ],
+      "line_auroc_ci": [
+        0.37852072310405643,
+        0.813227513227513
+      ],
+      "line_ap": [
+        0.8652380952380953,
+        0.09053982724448018
+      ],
+      "line_bacc": [
+        0.5399999999999999,
+        0.18991226044325488
+      ],
+      "line_f1": [
+        0.4828114478114477,
+        0.14967404035949994
+      ]
+    },
+    {
+      "name": "oracle:Cancer_type",
+      "kind": "metadata-oracle",
+      "ci_method": "n/a",
+      "n_lines": null,
+      "line_auroc": [
+        0.5066666666666666,
+        0.10143416036468625
+      ],
+      "line_auroc_ci": [
+        NaN,
+        NaN
+      ],
+      "line_ap": [
+        0.7749206349206349,
+        0.05890065342633204
+      ],
+      "line_bacc": [
+        0.5,
+        0.0
+      ],
+      "line_f1": [
+        0.43181818181818177,
+        0.01855674047563012
+      ]
+    },
+    {
+      "name": "oracle:dataset_source",
+      "kind": "metadata-oracle",
+      "ci_method": "n/a",
+      "n_lines": null,
+      "line_auroc": [
+        0.4700000000000002,
+        0.22642143596988928
+      ],
+      "line_auroc_ci": [
+        NaN,
+        NaN
+      ],
+      "line_ap": [
+        0.7874920634920635,
+        0.0868733740519706
+      ],
+      "line_bacc": [
+        0.4866666666666667,
+        0.03399346342395189
+      ],
+      "line_f1": [
+        0.42464646464646466,
+        0.024911638559943227
+      ]
+    }
+  ],
+  "oracles": {
+    "Cancer_type": {
+      "auroc": [
+        0.5066666666666666,
+        0.10143416036468625
+      ],
+      "average_precision": [
+        0.7749206349206349,
+        0.05890065342633204
+      ],
+      "balanced_accuracy": [
+        0.5,
+        0.0
+      ],
+      "f1_macro": [
+        0.43181818181818177,
+        0.01855674047563012
+      ]
+    },
+    "dataset_source": {
+      "auroc": [
+        0.4700000000000002,
+        0.22642143596988928
+      ],
+      "average_precision": [
+        0.7874920634920635,
+        0.0868733740519706
+      ],
+      "balanced_accuracy": [
+        0.4866666666666667,
+        0.03399346342395189
+      ],
+      "f1_macro": [
+        0.42464646464646466,
+        0.024911638559943227
+      ]
+    }
+  }
+}

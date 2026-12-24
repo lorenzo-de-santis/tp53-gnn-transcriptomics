@@ -1,0 +1,27 @@
+# Nominal pin set (NumPy-1 stack). The Bocconi cluster env `venv-tsgnn` that produced the
+# reported HPC results uses a newer stack (numpy 2.4.4, torch 2.11, xgboost 3.2, shap 0.51);
+# the code is compatible with both. See docs/REPRODUCIBILITY.md for the run environment.
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.11.4
+scikit-learn==1.4.2
+anndata==0.10.9
+scanpy==1.10.2
+mygene==3.2.2
+harmonypy==0.0.9
+torch==2.2.2
+torch-geometric==2.5.3
+torch-scatter==2.1.2
+torch-sparse==0.6.18
+torch-cluster==1.6.3
+torch-spline-conv==1.2.2
+optuna==3.6.1
+xgboost==2.0.3
+shap==0.45.1 ; python_version < "3.11"   # NumPy-1 stacks only
+shap>=0.51 ; python_version >= "3.11"     # NumPy-2 compatible (0.45.1 breaks on numpy>=2)
+umap-learn==0.5.6
+matplotlib==3.8.4
+seaborn==0.13.2
+networkx==3.2.1
+openpyxl==3.1.2
+pytest==8.2.2
